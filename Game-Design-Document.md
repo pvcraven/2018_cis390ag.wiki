@@ -5,7 +5,7 @@ Game design document goes here
 * Market Comparison. What is this game similar to? Why is it better?
 * Mechanics
 * Dynamics
-* [Aesthetics](Aesthetics)
-* Audience
+* Aesthetics
+* [Audience](Audience)
 * [Revenue-Model] (Model)
 * [About](About)
