@@ -5,7 +5,7 @@ Game design document goes here
 * [Story Arc, Type of arc, Story](Story)
 * Market Comparison. What is this game similar to? Why is it better?
 * Mechanics
-* Dynamics
+* [Dynamics](Dynamics)
 * Aesthetics
 * [Audience](Audience)
 * Model
