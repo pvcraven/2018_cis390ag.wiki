@@ -1,21 +1,8 @@
 # Mechanics
-## Movement
-### Jumping
-Description
-### Side-to-Side Movement
-Description
-### Sprinting
-Description
 ## Abilities
 ### Slow Down Time
 Description
-## Weapons
-### Melee
-Description
-### Ranged
-Description
-### Traps
-Description
+
 ## Inventory
 ### Crafting
 Description
@@ -23,6 +10,15 @@ Description
 Description
 ### Interact With Objects
 Description
+
+## Movement
+### Jumping
+Description
+### Side-to-Side Movement
+Description
+### Sprinting
+Description
+
 ## Vitality
 ### Health
 Description
@@ -30,6 +26,15 @@ Description
 Description
 ### Time
 Description (days, time in-level)
+
+## Weapons
+### Melee
+Description
+### Ranged
+Description
+### Traps
+Description
+
 ## Miscellaneous
 ### NPC Interaction
 Description
