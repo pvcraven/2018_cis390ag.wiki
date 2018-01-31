@@ -7,6 +7,6 @@ Game design document goes here
 * Mechanics
 * Dynamics
 * Aesthetics
-* Audience
+* [Aesthetics](Aesthetics)
 * [Revenue-Model] (Model)
 * [About](About)
