@@ -1,6 +1,7 @@
 # Potential Revenue
-1. **Character Customization Options:**
- New outfits, different colors swaps
-2.**DLC content**
- New levels
-3.**Upfront, one time payment for base game**
+**Character Customization Options:**
+ New outfits, new color pallets. These won't have an impact on game play
+**DLC content**
+ New levels/small story arc
+ 
+**Upfront, one time payment for base game**
