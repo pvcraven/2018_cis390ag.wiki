@@ -4,7 +4,7 @@ Game design document goes here
 * [W's (Who, what, where, when, why)](W's-(Who,-what,-where,-when,-why))
 * [Story Arc, Type of arc, Story](Story)
 * Market Comparison. What is this game similar to? Why is it better?
-* Mechanics
+* [Mechanics](Mechanics)
 * [Dynamics](Dynamics)
 * Aesthetics
 * [Audience](Audience)
