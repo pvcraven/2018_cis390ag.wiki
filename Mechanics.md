@@ -23,6 +23,13 @@ Description
 Description
 ### Healing
 Description
+## Vitality
+### Health
+Description
+### Stamina
+Description
+### Time
+Description (days, time in-level)
+## Miscellaneous
 ### NPC Interaction
 Description
-## 
