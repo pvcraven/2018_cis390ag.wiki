@@ -6,6 +6,8 @@
 
 **DLC content**
 
- New levels/small story arc
+ New levels/small story arcs
  
 **Upfront, one time payment for base game**
+
+ 
