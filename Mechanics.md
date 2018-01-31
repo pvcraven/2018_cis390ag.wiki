@@ -2,26 +2,26 @@
 ## Movement
 ### Jumping
 Description
-### Side-to-Side
+### Side-to-Side Movement
 Description
-### Optional "Dash"
+### Sprinting
 Description
 ## Abilities
 ### Slow Down Time
 Description
 ## Weapons
-### Ranged
-Description
 ### Melee
+Description
+### Ranged
 Description
 ### Traps
 Description
 ## Inventory
-### Interact With Objects
-Description
 ### Crafting
 Description
 ### Healing
+Description
+### Interact With Objects
 Description
 ## Vitality
 ### Health
