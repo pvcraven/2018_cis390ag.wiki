@@ -1,4 +1,4 @@
-#Similar Games:
+# Similar Games:
 
 * Fallout series (Aesthetic & Narrative Driven) 
 * 7 days to die (Aesthetic & Mechanic) 
@@ -10,7 +10,7 @@
 * Apocalypse Night (Overall)
 * Trespassers (Aesthetic & Perspective) 
 
-#How is our Game Better:
+# How is our Game Better:
 
 * Simple Side-scroller with in-depth narrative and mechanics
 * 2D perspective is uncommon in the current market
