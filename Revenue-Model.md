@@ -1,6 +1,6 @@
 # Potential Revenue
-***Character Customization Options:**
+**Character Customization Options:**
  New outfits, different colors swaps
-***DLC content**
+**DLC content**
  New levels
-***Upfront, one time payment for base game**
+**Upfront, one time payment for base game**
