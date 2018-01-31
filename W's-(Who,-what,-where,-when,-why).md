@@ -1,4 +1,4 @@
-**Who: **
+**Who:**
 * Survivor - named Tory (may be changed)
            - gender selection
            - 17 year old
