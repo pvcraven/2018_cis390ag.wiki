@@ -1,8 +1,5 @@
 **Who:**
-* Survivor - named Tory (may be changed)
-           - gender selection
-           - 17 year old
-           - NPC - brother, parents
+* Survivor - named Tory (may be changed), gender selection, 17 year old, NPCs - brother, parents
 
 * Enemies - zombies, bandits, 
 
