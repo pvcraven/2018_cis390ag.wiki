@@ -13,7 +13,7 @@ Description (ammunition)
 
 ## Movement
 ### Jumping
-The player can jump using the jump key.
+The player can jump using the jump key. Jumping depletes stamina at an increased rate.
 ### Side-to-Side Movement
 The player can move left and right using left and right movement keys.
 ### Sprinting
