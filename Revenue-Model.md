@@ -9,6 +9,7 @@
 **DLC content**
 
  * New levels/small story arcs
+ * This would be supplementary material for consumers that want a little more content.
  
 
 
