@@ -1,5 +1,7 @@
 ## Potential Revenue
 
+**Upfront, one time payment for base game**
+
 **Character Customization Options:**
 
  * New outfits, new color palettes. These won't have an impact on gameplay
@@ -8,6 +10,6 @@
 
  * New levels/small story arcs
  
-**Upfront, one time payment for base game**
+
 
  
