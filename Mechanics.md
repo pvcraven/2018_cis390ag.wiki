@@ -9,7 +9,7 @@ Description
 ### Healing
 Description
 ### Interact With Objects
-Description
+Description (ammunition)
 
 ## Movement
 ### Jumping
@@ -19,7 +19,7 @@ Description
 ### Sprinting
 Description
 
-## Vitality
+## Player Conditions
 ### Health
 Description
 ### Stamina
@@ -32,7 +32,9 @@ Description (days, time in-level)
 Description
 ### Ranged
 Description
-### Traps
+### Traps - Damage
+Description
+### Traps - Food
 Description
 
 ## Miscellaneous
