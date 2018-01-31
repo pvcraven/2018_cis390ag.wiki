@@ -9,5 +9,20 @@ Description
 ## Abilities
 ### Slow Down Time
 Description
-### Shooting
+## Weapons
+### Ranged
 Description
+### Melee
+Description
+### Traps
+Description
+## Inventory
+### Interact With Objects
+Description
+### Crafting
+Description
+### Healing
+Description
+### NPC Interaction
+Description
+## 
