@@ -6,7 +6,7 @@ Game design document goes here
 * [Market Comparison](Market-Comparison)
 * [Mechanics](Mechanics)
 * [Dynamics](Dynamics)
-* Aesthetics
+* [Aesthetics](Aesthetics)
 * [Audience](Audience)
 * [Revenue Model](Revenue-Model)
 * [About](About)
