@@ -9,3 +9,4 @@ Game design document goes here
 * Aesthetics
 * Audience
 * Revenue Model
+* About
