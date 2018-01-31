@@ -8,5 +8,5 @@ Game design document goes here
 * [Dynamics](Dynamics)
 * Aesthetics
 * [Audience](Audience)
-* [Revenue-Model](Revenue-Model)
+* [Revenue Model](Revenue-Model)
 * [About](About)
