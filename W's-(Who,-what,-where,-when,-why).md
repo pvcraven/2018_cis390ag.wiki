@@ -1,11 +1,15 @@
-Who:
+**Who: **
+* Survivor - named Tory (may be changed)
+           - gender selection
+           - 17 year old
+           - NPC - brother, parents
 
-What:
+* Enemies - zombies, bandits, 
 
-Where:
+**What:** Tory separated from parents. Needs to go to Reah City to meet them to live happily ever after.
 
-When: 
+**Where:** Starts in mountains, down through woods and towns, traverses back to city. Bad ending?
 
-Why:
+**When:** alternate modern era
 
-How?:
+**Why:** Go to city to find parents, rendezvous, desiring a happy ending that ends poorly
