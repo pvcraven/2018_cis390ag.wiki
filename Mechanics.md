@@ -24,8 +24,10 @@ The player can sprint by pressing and holding the sprint key. Sprinting depletes
 The player has a given number of hit points based on the difficulty chosen. Hit points are lost when the player interacts with hazards, gets hit by zombies, or falls too far. Hit points are gained whenever a player uses bandages, medkits, or other health items.
 ### Stamina
 The player has a given level of stamina based on the difficulty chosen. Stamina is gained by eating food and standing in place. Stamina is lost by moving and using melee attacks.
-### Time
+### Time - In-Level
 Description (days, time in-level, more time = more zombies)
+### Time - Overworld
+Description
 
 ## Weapons
 ### Melee
