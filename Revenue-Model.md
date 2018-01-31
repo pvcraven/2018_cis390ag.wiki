@@ -2,7 +2,7 @@
 
 **Upfront, one time payment for base game**
 
-**Character Customization Options**
+**Character customization options**
 
  * New outfits, skins, color palettes. These won't have an impact on gameplay.
 
