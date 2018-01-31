@@ -1,4 +1,4 @@
-# Potential Revenue
+## Potential Revenue
 
 **Character Customization Options:**
 
