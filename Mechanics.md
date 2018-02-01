@@ -9,7 +9,7 @@ The player can pick up objects lying on the ground by pressing the interact key.
 ### Doors
 The player can open and close doors by pressing the interact key.
 ### NPC Interaction
-The player can interact with NPC's (non-playable characters) by pressing the interact key. Certain NPC's can 
+The player can interact with NPC's (non-playable characters) by pressing the interact key. Certain NPC's provide dialogue and gameplay options that the player can respond to. 
 
 ## Inventory
 ### Crafting
