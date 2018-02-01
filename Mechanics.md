@@ -5,7 +5,7 @@ The player can slow down time by pressing the time-slow key. Slowing down time d
 
 ## Interaction
 ### Pickups
-The player can pick up objects lying on the ground by pressing the interact key. These objects are placed in the inventory if there is space available. Otherwise, the player needs to open a current inventory spot before placing the object in his inventory.
+The player can pick up objects lying on the ground by pressing the interact key. These objects are placed in the inventory if there is space available. Otherwise, the player needs to open a current inventory slot before placing the object in his inventory.
 ### Doors
 The player can open and close doors by pressing the interact key.
 ### NPC Interaction
@@ -38,15 +38,18 @@ The player has a time limit to complete each level. The time limit is dependant 
 Between levels, the player enters an Overworld that maps out the currently unlocked levels. Locked levels are hidden by a fog covering the Overworld map. The player has a given number of days to reach the final level. If the player fails to finish the final level within the given amount of days, the game ends and the player loses. 
 
 ## Weapons
+The player can hold up to two weapons at a time. There are two types of weapons: melee and ranged. The player can also hold traps in his inventory, but traps take a larger amount of inventory slots than regular items.
 ### Melee
-Description
+Melee weapons have a small range, but they typically have higher damage per hit than their ranged counterparts. They also lose durability as the player attacks. If a melee weapon's durability reaches zero, the weapon is broken and is removed from the player's weapon slot.
 ### Ranged
-Description
+Ranged weapons have a longer range than melee weapons. In order to use a ranged weapon, the player must have ammo that is compatible with that weapon. There are six different ammo types:
+* Light ammo: Used for pistols and submachine guns.
+* Medium ammo: Used for assault rifles.
+* Heavy ammo: Used for sniper rifles.
+* Shells: Used for shotguns.
+* Rockets: Used for rocket launchers.
+* Arrows: Used for bows.
 ### Traps - Damage
-Description
+Damage traps can be played in-level and can damage or debuff enemies depending on the type of trap. Traps take a certain amount of time to place. Once placed, a trap can be gathered again, but that takes time as well. Once placed, damage traps can be damaged by enemies.
 ### Traps - Food
-Description
-
-## Miscellaneous
-### NPC Interaction
-Description
+Food traps can be played in-level. If the player finishes the level in the allotted time and the trap survives, there is a small chance that food may be found "overnight" once the level is finished. 
