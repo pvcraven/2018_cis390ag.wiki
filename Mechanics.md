@@ -44,7 +44,7 @@ Melee weapons have a small range, but they typically have higher damage per hit 
 ### Ranged
 Ranged weapons have a longer range than melee weapons. In order to use a ranged weapon, the player must have ammo that is compatible with that weapon. There are six different ammo types:
 * Light ammo: Used for pistols and submachine guns.
-* Medium ammo: Used for assault rifles.
+* Medium ammo: Used for assault rifles and machine guns.
 * Heavy ammo: Used for sniper rifles.
 * Shells: Used for shotguns.
 * Rockets: Used for rocket launchers.
