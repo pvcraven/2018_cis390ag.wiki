@@ -15,7 +15,7 @@ The player can interact with NPC's (non-playable characters) by pressing the int
 ### Crafting
 The player can combine certain items together to craft new items. Crafting new items takes time in-level. 
 ### Healing
-The player can heal himself with bandages, medkits, and other items gathered throughout the level.
+The player can heal himself/herself with bandages, medkits, and other items gathered throughout the level.
 
 ## Movement
 ### Jumping
@@ -33,12 +33,12 @@ The player has a given level of stamina based on the difficulty chosen. Stamina 
 ### Adrenaline
 The player has a varying amount of adrenaline that slows down time. Adrenaline can be gained by picking up adrenaline pickups. Adrenaline is used by slowing down time.
 ### Time - In-Level
-The player has a time limit to complete each level. The time limit is dependant on the difficulty chosen. If the player completes the level within the time limit, one day is completed and he may continue to the next level. However, if the player fails to complete the level within the given time limit, one day is still completed, but he cannot advance past that level. 
+The player has a time limit to complete each level. The time limit is dependant on the difficulty chosen. If the player completes the level within the time limit, one day is completed and he/she may continue to the next level. However, if the player fails to complete the level within the given time limit, one day is still completed, but he/she cannot advance past that level. 
 ### Time - Overworld
 Between levels, the player enters an Overworld that maps out the currently unlocked levels. Locked levels are hidden by a fog covering the Overworld map. The player has a given number of days to reach the final level. If the player fails to finish the final level within the given amount of days, the game ends and the player loses. 
 
 ## Weapons
-The player can hold up to two weapons at a time. There are two types of weapons: melee and ranged. The player can also hold traps in his inventory, but traps take a larger amount of inventory slots than regular items.
+The player can hold up to two weapons at a time. There are two types of weapons: melee and ranged. The player can also hold traps in his/her inventory, but traps take a larger amount of inventory slots than regular items.
 ### Melee
 Melee weapons have a small range, but they typically have higher damage per hit than their ranged counterparts. They also lose durability as the player attacks. If a melee weapon's durability reaches zero, the weapon is broken and is removed from the player's weapon slot.
 ### Ranged
