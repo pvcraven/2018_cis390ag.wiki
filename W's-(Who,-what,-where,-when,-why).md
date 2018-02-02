@@ -37,7 +37,7 @@
         * 3 different bandit designs based on weapon choice
             * Western bandit with gun
             * Biker bandit with tire iron
-            * Soccer mom bandit vacuum
+            * Townies bandit with baseball bat
         * Artistic License on appearance
         * Animations
             * Walking, Running, Attacking, Dying
