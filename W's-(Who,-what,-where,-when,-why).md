@@ -59,6 +59,27 @@
 
 **Where:** Starts in mountains, down through woods and towns, traverses back to city.
 
+* Top of Mountain
+    * Top of mountain
+    * Cloud backgrounds
+    * Tree tops, Evergreens
+    * Snow
+
+* Bottom of Mountain
+    * Greenery, Trees, Shrubs, Grass
+
+* Small Town
+    * Houses
+
+* Outer City
+
+* Inner City
+    * Houses
+
 **When:** alternate modern era, zombie apocalypse 
 
 **Why:** Go to city to find parents and save them. 
+
+**Art Style
+* Pixel
+    * Open to change
