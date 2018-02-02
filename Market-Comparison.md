@@ -2,13 +2,12 @@
 
 * Fallout series (Aesthetic & Narrative Driven) 
 * 7 days to die (Aesthetic & Mechanic) 
-* Minecraft (Mechanic)
+* Minecraft (Crafting Mechanic)
 * Left 4 Dead series (Aesthetic) 
 * Terraria (Possible graphic style)
-* Red Dead Redemption (Mechanic)
-* Gauntlet II (Perspective Option)
-* Apocalypse Night (Overall)
-* Trespassers (Aesthetic & Perspective) 
+* Apocalypse Night (Overall aesthetic and gameplay inspiration)
+* Trespassers (Graphic style and aesthetic) 
+* Hollow Knight (Dark mood, 2D action-adventure game, player has many abilities)
 
 # How is our Game Better:
 
