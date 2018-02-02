@@ -1,7 +1,13 @@
 **Who:**
 * Survivor - named Tory (may be changed), gender selection, 17 year old, NPCs - brother(Terry), parents(Mary and Perry)
 
-** Test
+    * Tory
+
+        * Select Male/Female options
+*** No other customization traits
+*** 17 Years Old
+**** Possible age changes as time moves on
+*** Artistic License 
 
 * Enemies - zombies (3 types), bandits (3 types/ 3 weapons), bosses?
 
