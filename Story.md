@@ -1,6 +1,6 @@
 This is a story about a man named Tory. He is today's Oedipus; his story begins with his fall, rise, and then inevitable fall. 
 
-the zombie apocalypse has been in full swing for several months, and supplies are running thin. The family has two weeks of rations left. Tory, and his brother Terry set out of the city to go hunt and find supplies in the mountains. After a sudden shriek, Tory turns the corner of the cabin they are looting; a gruesome sight captivates his view. Terry, the brother is being eaten by a rabid, humanoid creature. After fending off the fiend, Terry has been mortally wounded and dies in our hero's arms.
+The zombie apocalypse has been in full swing for several months, and supplies are running thin. The family has <arbitrary amount of time> of rations left. Tory, and his brother Terry set out of the city to go hunt and find supplies in the mountains. After a sudden shriek, Tory turns the corner of the cabin they are looting; a gruesome sight captivates his view. Terry, the brother is being eaten by a rabid, humanoid creature. After fending off the fiend, Terry has been mortally wounded and dies in our hero's arms.
 
 After mourning for a few moments, the thought of the brother's feeble parents encroaches like a siren in Tory's mind. Tory must return home, to the city, to rescue his last remaining kin.
 
