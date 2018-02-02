@@ -14,7 +14,7 @@ After mourning for a few moments, the thought of the brother's feeble parents ec
 
 *Second Level* - This is in the foot hills.
 
-*Third Level* - This is in the plains on the outskirts of the city.
+*Third Level* - Small town on the outskirts of the city; great place to accumulate more resources.
 
 *Final Level* - This is the last level just before entering the city, and is the hardest winnable level 
 
