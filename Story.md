@@ -10,11 +10,11 @@ After mourning for a few moments, the thought of the brother's feeble parents ec
 # Levels
 *Training* - This is the tutorial map, since it is Tory's first time going scavenging, this is where Tory first learns how to craft basic supplies such as a **tourniquet** *(heals)*. He would learn how to shoot with a **pistol** *(short range, weak)*, basic melee combat with a **knife** *(short range, dulls over time)*, and looting by picking up **food** *(restores stamina)*. He is also thought how to use the inventory.
 
-*First Level* - This is at the top of the mountian
+*First Level* - This is at the top of the mountain. This should be manageable, with rocks and stuff to jump on to help avoai
 
 *Second Level* - This is in the foot hills.
 
-*Third Level* - Small town on the outskirts of the city; great place to accumulate more resources.
+*Third Level* - Small town on the outskirts of the city; great place to accumulate more resources as there will be many buildings to enter and loot.
 
 *Final Level* - This is the last level just before entering the city, and is the hardest winnable level 
 
