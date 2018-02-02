@@ -4,9 +4,6 @@
 * Story based game
 * Punishing gameplay
 
-
-spiel 
-
 # Platforms
 * PC and Mac
 * Web
