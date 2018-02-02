@@ -10,17 +10,18 @@ After mourning for a few moments, the thought of the brother's feeble parents ec
 # Levels
 *Training* - This is the tutorial map, and this is where Tory first learns how to craft basic supplies such as a **tourniquet** *(heals)*. He would learn how to shoot with a **pistol** *(short range, weak)*, basic melee combat with a **knife** *(short range, dulls over time)*, and looting by picking up **food** *(restores stamina)*. He is also thought how to use the inventory.
 
-*First Level* -
+*First Level* - This is at the top of the mountian
 
-*Second Level* -
+*Second Level* - This is in the foot hills.
 
-*Third Level* -
+*Third Level* - This is in the plains on the outskirts of the city.
 
-*Final Level* - This is the last level just before entering the city 
+*Final Level* - This is the last level just before entering the city, and is the hardest winnable level 
 
 # At the end
 Tory eventually makes his way to Reah City, where his parents live. He reaches the city, discovers that his parents are not present. He realizes that he had brought a giant horde of zombies with him to the city. He must now defend against the horde and he sees his zombie parents in the horde. The ultimate fall is having to kill them.
 
+*Last Fight* - This is the last fight, and it is set such that there is no end, Tory will have to die, at one wave or another.
 
 Why is ther this presure on time, 
 
