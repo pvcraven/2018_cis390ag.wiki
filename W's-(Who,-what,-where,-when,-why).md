@@ -2,11 +2,11 @@
 * Survivor - named Tory (may be changed), gender selection, 17 year old, NPCs - brother(Terry), parents(Mary and Perry)
 
     * Tory
-
         * Select Male/Female options
         * No other customization traits
         * 17 Years Old
         * Possible age changes as time moves on
+        * Has some weapon
         * Animation for motion control
         * Artistic License 
 
@@ -18,9 +18,33 @@
     * Terry
         * No animation
         * Dead sprite
+        * 19-20 in age
         * Artistic License
 
 * Enemies - zombies (3 types), bandits (3 types/ 3 weapons), bosses?
+
+    * Zombie
+        * 3 different zombie designs
+        * Animation
+            * Walking, Running, Crawling
+        * Attacking Motion Control
+            * Lunging, Swiping, Grabbing, Flopping, Dying
+        * Sounds
+            * Groaning, Dying Sounds, Gurgling
+        * Artistic License on appearance
+
+    * Bandits
+        * 3 different bandit designs based on weapon choice
+            * Western bandit with gun
+            * Biker bandit with tire iron
+            * Soccer mom bandit vacuum
+        * Artistic License on appearance
+        * Animations
+            * Walking, Running, Attacking, Dying
+        * Sounds
+            * Yelling, Talking, General Taunting, Grunting 
+ 
+
 
 **What:** Tory separated from parents. Needs to go to Reah City to meet them
 
