@@ -8,7 +8,7 @@ After mourning for a few moments, the thought of the brother's feeble parents ec
 **The main game-play occurs as we follow Tory along his trek to Reah City.** He finds resources and materials along his journey; which he is able to craft and utilize the aid in the journey. As Tory moves through the map there are Easter Eggs that suggest the brother's parents are actually on their way up the mountain trying to find their sons.
 
 # Levels
-*Training* - This is the tutorial map, and this is where Tory first learns how to craft basic supplies such as a **tourniquet** *(heals)*. He would learn how to shoot with a **pistol** *(short range, weak)*, basic melee combat with a **knife** *(short range, dulls over time)*, and looting by picking up **food** *(restores stamina)*. He is also thought how to use the inventory.
+*Training* - This is the tutorial map, since it is Tory's first time going scavenging, this is where Tory first learns how to craft basic supplies such as a **tourniquet** *(heals)*. He would learn how to shoot with a **pistol** *(short range, weak)*, basic melee combat with a **knife** *(short range, dulls over time)*, and looting by picking up **food** *(restores stamina)*. He is also thought how to use the inventory.
 
 *First Level* - This is at the top of the mountian
 
