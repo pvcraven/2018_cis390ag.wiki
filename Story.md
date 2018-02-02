@@ -23,6 +23,4 @@ Tory eventually makes his way to Reah City, where his parents live. He reaches t
 
 *Last Fight* - This is the last fight, and it is set such that there is no end, Tory will have to die, at one wave or another.
 
-Why is ther this presure on time, 
-
 [Story Board](https://imgur.com/YFmTrhd)
