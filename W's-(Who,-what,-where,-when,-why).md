@@ -43,10 +43,19 @@
             * Walking, Running, Attacking, Dying
         * Sounds
             * Yelling, Talking, General Taunting, Grunting 
+
+    * Bosses
+        * Head of the Bandits
+            * Head Biker, Head Soccer Mom, Head Cowboy
+        * Animation
+            * See Bandits
+        * Sounds
+            * See Bandits
+        * Artistic License on appearance
  
-
-
 **What:** Tory separated from parents. Needs to go to Reah City to meet them
+
+* [See story for more details](Story)
 
 **Where:** Starts in mountains, down through woods and towns, traverses back to city.
 
