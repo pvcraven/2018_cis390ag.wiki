@@ -8,7 +8,7 @@ After mourning for a few moments, the thought of the brother's feeble parents en
 **The main game-play occurs as we follow Tory along his trek to Reah City.** He finds resources and materials along his journey; which he is able to craft and utilize the aid in the journey. As Tory moves through the map there are Easter Eggs that suggest the brother's parents are actually on their way up the mountain trying to find their sons.
 
 # Levels
-Training - This is the tutorial map, and this is where Tory first learns how to craft basic supplies such as a **tourniquet** *(heals)*. He would learn how to shoot with a **pistol** *(short range, weak)*, basic melee combat with a **knife** *(short range, no ammo depletion)*, and looting by picking up **food** *(restores stamina)*. How to use the inventory.
+Training - This is the tutorial map, and this is where Tory first learns how to craft basic supplies such as a **tourniquet** *(heals)*. He would learn how to shoot with a **pistol** *(short range, weak)*, basic melee combat with a **knife** *(short range, no ammo depletion)*, and looting by picking up **food** *(restores stamina)*. He is also tought how to use the inventory.
 
 Tory eventually makes his way to Reah City, where his parents live.. He reaches the city, discovers that his parents are not present. He realizes that he had brought a giant horde of zombies with him to the city. He must now defend against the horde and he sees his zombie parents in the horde. The ultimate fall is having to kill them.
 
