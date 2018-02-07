@@ -1,34 +1,34 @@
-#Level 1
+# Level 1
 top of mountain
 rocks, trees, shrubs
 snow to forest
 underground secret tunnel
-##Layers
-###Background
+## Layers
+### Background
 sky, clouds, sun, mountains trees, shrubs, camp
-###Middle Ground
+### Middle Ground
 character, enemies, rocks to jump on, trees to jump on or duck under, other items
-###Foreground
+### Foreground
 shrubs, rocks, trees
-###Lighting
-###UI
+### Lighting
+### UI
 ammo, health, stamina, other item levels
-##Movement
-###Character
+## Movement
+### Character
 forward, backward, jump, duck, double down to pass through platforms
-###Enemies
+### Enemies
 forward, backward
-###Other
+### Other
 proximity lighting of items
-###Screen Movement
+### Screen Movement
 limited backward screen movement but camera is free moving
 once past a certain point there is no going back i.e. can't jump high enough to get back up on cliff  
-###Tree Branches
+### Tree Branches
 move with weight of character, drops character if on branch too long
 ## Pickup and Crafting Objects
-###Items to pick up
+### Items to pick up
 sticks or wood, rocks, berries, explosive(mine), old camp materials(canteen, tent), nails
-###Combine to make
+### Combine to make
 fire, hatchet, medicine, nail bat(weapon)
-##Death Options
-fall damage, zombies, explosion in mine, shoot thyself, 
+## Death Options
+fall damage, zombies, explosion in mine, shoot thyself
