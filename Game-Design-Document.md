@@ -10,3 +10,4 @@
 * [Revenue Model](Revenue-Model)
 * [About](About)
 * [Level 1](Level-1)
+* [Training Level](Training-Level)
