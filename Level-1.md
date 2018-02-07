@@ -27,7 +27,7 @@ once past a certain point there is no going back i.e. can't jump high enough to 
 move with weight of character, drops character if on branch too long
 ## Pickup and Crafting Objects
 ### Items to pick up
-sticks or wood(branch can be weapon), rocks, berries, explosive(mine), old camp materials(canteen, tent), nails, bullets, pick ax
+sticks or wood(branch can be weapon), rocks, berries, explosive(mine), old camp materials(canteen, tent, backpack, canned food), nails, bullets, pick ax
 ### Combine to make
 fire, hatchet, medicine, nail bat(weapon), fire branch
 ## Death Options
