@@ -1,0 +1,22 @@
+**Training Level**
+1.	Movement
+      * W,A,S,D - player movement, interface movement
+      * Interact, select - F
+      * Jump - Space
+      * Sprint - Shift
+      * Inventory - TAB
+      * Attack - ???
+2.	Gathering
+3.	Items – inventory
+      * Eat
+      * Ammo
+      * Tools/Weapons
+4.	Weapon use
+      * Aiming - Mouse
+      * Melee - F?
+      * Fire -  L. Click
+5.	Crafting???
+7.	Adrenaline mech???
+8.	Interactions - F
+      * NPCs
+      * pickups
