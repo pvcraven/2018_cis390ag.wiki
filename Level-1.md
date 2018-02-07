@@ -1,6 +1,5 @@
 # Level 1
-top of mountain
-rocks, trees, shrubs
+top of mountain,rocks, trees, shrubs
 snow to forest
 underground secret tunnel
 ## Layers
