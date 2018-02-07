@@ -1,0 +1,29 @@
+# Level 1
+top of mountain
+rocks, trees, shrubs
+snow to forest
+underground secret tunnel
+## Layers
+### Background
+sky, clouds, sun, mountains trees, shrubs, camp
+### Middle Ground
+character, enemies, rocks to jump on, trees to jump on or duck under, other items
+### Foreground
+shrubs, rocks, trees
+### Lighting
+### UI
+ammo, health, stamina, other item levels
+## Movement
+### Character
+forward, backward, jump, duck, double down to pass through platforms
+### Enemies
+forward, backward
+### Other
+proximity lighting of items
+### Tree Branches
+move with weight of character, drops character if on branch too long
+## Pickup and Crafting Objects
+### Items to pick up
+sticks or wood, rocks, berries, explosive(mine), old camp materials(canteen, tent), nails
+###Combine to make
+fire, hatchet, medicine, nail bat(weapon)
