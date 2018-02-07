@@ -10,29 +10,6 @@ After mourning for a few moments, the thought of the brother's feeble parents ec
 # Levels
 *Training* - This is the tutorial map, since it is Tory's first time going scavenging, this is where Tory first learns how to craft basic supplies such as a **tourniquet** *(heals)*. He would learn how to shoot with a **pistol** *(short range, weak)*, basic melee combat with a **knife** *(short range, dulls over time)*, and looting by picking up **food** *(restores stamina)*. He is also thought how to use the inventory.
 
-**Training Level**
-1.	Movement
-      * W,A,S,D - player movement, interface movement
-      * Interact, select - F
-      * Jump - Space
-      * Sprint - Shift
-      * Inventory - TAB
-      * Attack - ???
-2.	Gathering
-3.	Items – inventory
-      * Eat
-      * Ammo
-      * Tools/Weapons
-4.	Weapon use
-      * Aiming - Mouse
-      * Melee - F?
-      * Fire -  L. Click
-5.	Crafting???
-7.	Adrenaline mech???
-8.	Interactions - F
-      * NPCs
-      * pickups
-
 *First Level* - This is at the top of the mountain. This should be manageable, with rocks and stuff to jump on to help avoai
 
 *Second Level* - This is in the foot hills.
