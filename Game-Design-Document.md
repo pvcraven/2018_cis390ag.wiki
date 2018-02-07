@@ -1,4 +1,3 @@
-Game design document goes here
 
 * [Summary of Game](Summary-of-Game)
 * [W's (Who, what, where, when, why)](W's-(Who,-what,-where,-when,-why))
