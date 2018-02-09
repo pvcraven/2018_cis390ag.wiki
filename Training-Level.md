@@ -5,7 +5,7 @@
       * Jump - Space
       * Sprint - Shift
       * Inventory - TAB
-      * Attack - ???
+      * Attack - X
 2.	Gathering
 3.	Items – inventory
       * Eat
