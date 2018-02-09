@@ -38,7 +38,7 @@ The player has a time limit to complete each level. The time limit is dependant 
 Between levels, the player enters an Overworld that maps out the currently unlocked levels. Locked levels are hidden by a fog covering the Overworld map. The player has a given number of days to reach the final level. If the player fails to finish the final level within the given amount of days, the game ends and the player loses. 
 
 ## Weapons
-The player can hold up to two weapons at a time. There are two types of weapons: melee and ranged. The player can also hold traps in his/her inventory, but traps take a larger amount of inventory slots than regular items.
+The player can hold up to three weapons at a time. There are two types of weapons: melee and ranged. The player can also hold traps in his/her inventory, but traps take a larger amount of inventory slots than regular items.
 ### Melee
 Melee weapons have a small range, but they typically have higher damage per hit than their ranged counterparts. They also lose durability as the player attacks. If a melee weapon's durability reaches zero, the weapon is broken and is removed from the player's weapon slot.
 ### Ranged
