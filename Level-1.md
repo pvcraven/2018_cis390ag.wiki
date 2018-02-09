@@ -32,3 +32,5 @@ sticks or wood(branch can be weapon), rocks, berries, explosive(mine), old camp 
 fire, hatchet, medicine, nail bat(weapon), fire branch
 ## Death Options
 fall damage, zombies, explosion in mine, shoot thyself
+
+https://imgur.com/a/L4foe
