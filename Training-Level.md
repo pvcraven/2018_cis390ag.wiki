@@ -20,3 +20,6 @@
 8.	Interactions - F
       * NPCs
       * pickups
+
+**Training Level Image**
+https://imgur.com/a/L4foe
