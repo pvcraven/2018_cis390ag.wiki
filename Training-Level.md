@@ -22,4 +22,4 @@
       * pickups
 
 **Training Level Image**
-https://imgur.com/a/L4foe
+1. https://imgur.com/a/L4foe
