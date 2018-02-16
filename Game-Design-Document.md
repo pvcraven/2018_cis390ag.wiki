@@ -11,3 +11,4 @@
 * [About](About)
 * [Level 1](Level-1)
 * [Training Level](Training-Level)
+* [Sprite Sizes](Sprite-Sizes)
