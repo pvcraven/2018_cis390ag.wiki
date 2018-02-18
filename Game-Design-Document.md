@@ -9,6 +9,6 @@
 * [Audience](Audience)
 * [Revenue Model](Revenue-Model)
 * [About](About)
-* [Level 1](Level-1)
-* [Training Level](Training-Level)
 * [Sprite Sizes](Sprite-Sizes)
+* [Training Level](Training-Level)
+* [Level 1](Level-1)
