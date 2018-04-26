@@ -20,6 +20,7 @@
 * Have a group chat for communication outside of class/school emails
 ## Tips To Avoid Wasting Work
 * Plan out sprints ahead of time, so you don't repeat or replace old work
+* Follow standards to avoid redoing items (like image sizes)
 ## Tips When You Don't Know What To Contribute
 
 ## Code Architecture Tips
