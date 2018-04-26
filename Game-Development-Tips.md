@@ -4,7 +4,7 @@
 
 ## Unity Tips
 * Always check in the meta file if you created the file
-* Set standards for the game early on (sprite sizes, script types and style etc) 
+* Add files in Unity not in the file explorer, then the .meta files will get added in the project
 ## Project Management Tips
 
 ## Tips To Be A Good Team Member
