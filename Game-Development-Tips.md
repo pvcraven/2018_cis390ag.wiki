@@ -1,15 +1,16 @@
 ## Project Selection Tips
-
+* Think small. The first game you make will be bad. Don't add too much fluff.
 ## Self-Promotion
 
 ## Unity Tips
-
+* Always check in the meta file if you created the file
 ## Project Management Tips
 
 ## Tips To Be A Good Team Member
-
+* Don't be passive aggressive about your problems with the project.
+* Be clear with what you are trying to get across.
 ## Tips To Avoid Wasting Work
-
+* Plan out sprints ahead of time, so you don't repeat or replace old work
 ## Tips When You Don't Know What To Contribute
 
 ## Code Architecture Tips
