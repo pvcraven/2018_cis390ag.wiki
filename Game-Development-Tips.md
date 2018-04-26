@@ -14,9 +14,9 @@
 ## Tips When You Don't Know What To Contribute
 
 ## Code Architecture Tips
-
+* Standardize structures for directories and coding
 ## Coding Tips
-
+* Create standards for everything before you start the project
 ## Ways To Avoid Regression
 
 ## Git Tips
