@@ -25,6 +25,8 @@
 * `git status` - See what has changed
 * `git fetch` - Grab stuff from the server, but don't merge
 * `git merge` - Merge 
+* `git merge --no-commit --no-ff test_branch` - Merge, but don't commit the merge
+* `git merge --abort` - Abort a merge
 * `git pull` - Fetch and Merge
 * `git add myfile.txt` - Add `myfile.txt` to be committed
 * `git add .` - Add everything
