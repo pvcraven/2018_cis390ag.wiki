@@ -6,11 +6,11 @@
 * Always check in the meta file if you created the file
 * Add files in Unity not in the file explorer, then the .meta files will get added in the project
 ## Project Management Tips
+* Have some sort of Standup Meeting each week where everyone talks about what they are doing for the week.  This could avoid multiple people working on the same thing.
 
 ## Tips To Be A Good Team Member
 * Don't be passive aggressive about your problems with the project.
 * Be clear with what you are trying to get across.
-* Make sure pushes are well documented, linked, and described thoroughly. 
 ## Tips To Avoid Wasting Work
 * Plan out sprints ahead of time, so you don't repeat or replace old work
 ## Tips When You Don't Know What To Contribute
