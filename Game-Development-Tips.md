@@ -1,6 +1,6 @@
 ## Project Selection Tips
 * Think small. The first game you make will be bad. Don't add too much fluff.
-* Establish critical tasks that need to be done from the first sprint on. 
+
 ## Self-Promotion
 
 ## Unity Tips
@@ -11,6 +11,7 @@
 * Have some sort of Standup Meeting each week where everyone talks about what they are doing for the week.  This could avoid multiple people working on the same thing.
 * Create 'departments'.  Have different teams that work in different departments (art, sounds, functionality, etc.) and switch departments every sprint.
 * Have a person in charge of each sprint.  This person will assign the cards and manage what the class does for each sprint.
+* Establish critical tasks that need to be done from the first sprint on. 
 
 ## Tips To Be A Good Team Member
 * Don't be passive aggressive about your problems with the project.
