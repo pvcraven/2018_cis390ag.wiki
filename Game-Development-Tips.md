@@ -8,13 +8,11 @@
 ## Project Management Tips
 * Have some sort of Standup Meeting each week where everyone talks about what they are doing for the week.  This could avoid multiple people working on the same thing.
 * Create 'departments'.  Have different teams that work in different departments (art, sounds, functionality, etc.) and switch departments every sprint.
+* Have a person in charge of each sprint.  This person will assign the cards and manage what the class does for each sprint.
 
 ## Tips To Be A Good Team Member
 * Don't be passive aggressive about your problems with the project.
 * Be clear with what you are trying to get across.
-* Don't blindly push changes- check that you are only pushing items that you want to.
-* Do work outside of class, don't wait to make changes and push in class or you may run into errors as everyone does the same thing. 
-
 ## Tips To Avoid Wasting Work
 * Plan out sprints ahead of time, so you don't repeat or replace old work
 ## Tips When You Don't Know What To Contribute
