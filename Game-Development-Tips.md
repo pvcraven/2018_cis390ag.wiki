@@ -6,13 +6,17 @@
 
 ## Project Management Tips
 
-## Tips to Avoid Wasting Work
+## Tips To Be A Good Team Member
+
+## Tips To Avoid Wasting Work
 
 ## Tips When You Don't Know What To Contribute
 
 ## Code Architecture Tips
 
 ## Coding Tips
+
+## Ways To Avoid Regression
 
 ## Git Tips
 
