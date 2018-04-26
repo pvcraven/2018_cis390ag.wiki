@@ -12,6 +12,9 @@
 ## Tips To Be A Good Team Member
 * Don't be passive aggressive about your problems with the project.
 * Be clear with what you are trying to get across.
+* Don't blindly push changes- check that you are only pushing items that you want to.
+* Do work outside of class, don't wait to make changes and push in class or you may run into errors as everyone does the same thing. 
+
 ## Tips To Avoid Wasting Work
 * Plan out sprints ahead of time, so you don't repeat or replace old work
 ## Tips When You Don't Know What To Contribute
