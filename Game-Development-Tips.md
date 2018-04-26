@@ -6,6 +6,7 @@
 ## Unity Tips
 * Always check in the meta file if you created the file
 * Add files in Unity not in the file explorer, then the .meta files will get added in the project
+* Keep consistent version of Unity
 ## Project Management Tips
 * Have some sort of Standup Meeting each week where everyone talks about what they are doing for the week.  This could avoid multiple people working on the same thing.
 * Create 'departments'.  Have different teams that work in different departments (art, sounds, functionality, etc.) and switch departments every sprint.
