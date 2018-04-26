@@ -21,6 +21,7 @@
 ## Tips To Avoid Wasting Work
 * Plan out sprints ahead of time, so you don't repeat or replace old work
 * Follow standards to avoid redoing items (like image sizes)
+* If you're making an asset, be sure to implement the asset as well (ex: If you make a sound, implement the sound too.)
 ## Tips When You Don't Know What To Contribute
 * Check Wiki for what we haven't implemented yet
 ## Code Architecture Tips
