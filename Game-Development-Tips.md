@@ -22,7 +22,7 @@
 * Plan out sprints ahead of time, so you don't repeat or replace old work
 * Follow standards to avoid redoing items (like image sizes)
 ## Tips When You Don't Know What To Contribute
-
+* Check Wiki for what we haven't implemented yet
 ## Code Architecture Tips
 * Standardize structures for directories and coding
 ## Coding Tips
