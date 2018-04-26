@@ -4,9 +4,9 @@
 ## Self-Promotion
 
 ## Unity Tips
+* Don't update Unity without checking with the class first - everyone should be using the same version to avoid any potential update changes.  
 * Always check in the meta file if you created the file
 * Add files in Unity not in the file explorer, then the .meta files will get added in the project
-* Unity Answers Community is a very useful tool.  However, don't forget to ask classmates as well.
 ## Project Management Tips
 * Have some sort of Standup Meeting each week where everyone talks about what they are doing for the week.  This could avoid multiple people working on the same thing.
 * Create 'departments'.  Have different teams that work in different departments (art, sounds, functionality, etc.) and switch departments every sprint.
