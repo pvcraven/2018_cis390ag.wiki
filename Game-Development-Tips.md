@@ -1,21 +1,20 @@
 ## Project Selection Tips
 * Think small. The first game you make will be bad. Don't add too much fluff.
-
+* Establish critical tasks that need to be done from the first sprint on. 
 ## Self-Promotion
 
 ## Unity Tips
 * Always check in the meta file if you created the file
 * Add files in Unity not in the file explorer, then the .meta files will get added in the project
-* Keep consistent version of Unity
 ## Project Management Tips
 * Have some sort of Standup Meeting each week where everyone talks about what they are doing for the week.  This could avoid multiple people working on the same thing.
 * Create 'departments'.  Have different teams that work in different departments (art, sounds, functionality, etc.) and switch departments every sprint.
 * Have a person in charge of each sprint.  This person will assign the cards and manage what the class does for each sprint.
-* Establish critical tasks that need to be done from the first sprint on. 
 
 ## Tips To Be A Good Team Member
 * Don't be passive aggressive about your problems with the project.
 * Be clear with what you are trying to get across.
+* Have a group chat for communication outside of class/school emails
 ## Tips To Avoid Wasting Work
 * Plan out sprints ahead of time, so you don't repeat or replace old work
 ## Tips When You Don't Know What To Contribute
