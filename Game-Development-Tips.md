@@ -19,6 +19,7 @@
 * Standardize structures for directories and coding
 ## Coding Tips
 * Create standards for everything before you start the project
+* Create format standards for code, or follow already set formatting
 ## Ways To Avoid Regression
 
 ## Git Tips
