@@ -25,6 +25,7 @@
 ## Ways To Avoid Regression
 
 ## Git Tips
+* Be familiar with GIT before starting the project.  At least understand the basics of how git works.
 
 ### Git Commands
 
