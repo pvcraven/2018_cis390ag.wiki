@@ -1,5 +1,6 @@
 ## Project Selection Tips
 * Think small. The first game you make will be bad. Don't add too much fluff.
+* Establish critical tasks that need to be done from the first sprint on. 
 ## Self-Promotion
 
 ## Unity Tips
