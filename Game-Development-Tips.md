@@ -10,6 +10,7 @@
 * Don't update Unity without checking with the class first - everyone should be using the same version to avoid any potential update changes.  
 * **Always check in the meta file if you created the file**
 * Add files in Unity not in the file explorer, then the .meta files will get added in the project
+
 ## Project Management Tips
 * Establish critical tasks that need to be done from the first sprint on. 
 * Have some sort of Standup Meeting each week where everyone talks about what they are doing for the week.  This could avoid multiple people working on the same thing.
@@ -20,17 +21,22 @@
 * Don't be passive aggressive about your problems with the project.
 * Be clear with what you are trying to get across.
 * Have a group chat for communication outside of class/school emails
+
 ## Tips To Avoid Wasting Work
 * Plan out sprints ahead of time, so you don't repeat or replace old work
 * Follow standards to avoid redoing items (like image sizes)
-* If you're making an asset, be sure to implement the asset as well (ex: If you make a sound, implement the sound too.)
+* If you're making an asset, be sure to implement the asset as well (ex: If you make a sound, implement the sound too.) Otherwise you are just wasting your time.
+
 ## Tips When You Don't Know What To Contribute
 * Check Wiki for what we haven't implemented yet
+
 ## Code Architecture Tips
 * Standardize structures for directories and coding
+
 ## Coding Tips
 * Create standards for everything before you start the project
 * Create format standards for code, or follow already set formatting
+
 ## Ways To Avoid Regression
 
 ## Git Tips
