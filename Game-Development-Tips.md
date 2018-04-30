@@ -1,8 +1,10 @@
 ## Project Selection Tips
 * Think small. The first game you make will be bad. Don't add too much fluff.
-
 * Consider the horrors of 2D...
+
 ## Self-Promotion
+* Reports are critical. Failing to turn in a report kills the grade.
+* Status reports, even if they are just kept for you, will be key for promotion and tracking the work that you've done. Don't forget  to advertise the work that you are able to do. 
 
 ## Unity Tips
 * Don't update Unity without checking with the class first - everyone should be using the same version to avoid any potential update changes.  
